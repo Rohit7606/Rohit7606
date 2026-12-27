@@ -1,0 +1,45 @@
+"""Select the approved profile at execution time, leaving the last good README on failure."""
+from datetime import datetime
+from hashlib import sha256
+from pathlib import Path
+import re
+from zoneinfo import ZoneInfo
+
+root = Path(__file__).resolve().parents[2]
+templates = Path(__file__).parent
+
+
+def period(hour):
+    if 6 <= hour < 11:
+        return "morning"
+    if 11 <= hour < 17:
+        return "day"
+    if 17 <= hour < 20:
+        return "sunset"
+    return "night"
+
+
+def validated(key):
+    data = (templates / (key + ".txt")).read_bytes()
+    paths = set(re.findall(r'(?:src|srcset)="(assets/[^"]+)"', data.decode()))
+    if len(paths) != 148 or b'CREDITS.md' in data or b'Android is a trademark' in data:
+        raise ValueError("Unexpected profile template")
+    if b'Android is a trademark' not in (root / "CREDITS.md").read_bytes():
+        raise ValueError("Missing credits")
+    for path in paths:
+        if not re.fullmatch(r'assets/[\w-]+-[0-9a-f]{16}\.svg', path):
+            raise ValueError(path)
+        if not path.endswith("-" + sha256((root / path).read_bytes()).hexdigest()[:16] + ".svg"):
+            raise ValueError(path)
+    return data
+
+
+if __name__ == "__main__":
+    key = period(datetime.now(ZoneInfo("Asia/Kolkata")).hour)
+    data = validated(key)
+    target = root / "README.md"
+    if target.read_bytes() != data:
+        pending = root / ".README.tmp"
+        pending.write_bytes(data)
+        pending.replace(target)
+    print("Verified", key, "profile")
