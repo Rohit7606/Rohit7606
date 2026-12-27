@@ -1,11 +1,10 @@
 """Select the approved profile at execution time, leaving the last good README on failure."""
-from datetime import datetime
+from datetime import datetime, timedelta, timezone
 from hashlib import sha256
 from html import escape
 from pathlib import Path
 import re
 from urllib.parse import urlsplit
-from zoneinfo import ZoneInfo
 
 root = Path(__file__).resolve().parents[2]
 templates = Path(__file__).parent
@@ -54,7 +53,7 @@ def validated(key):
 
 
 if __name__ == "__main__":
-    key = period(datetime.now(ZoneInfo("Asia/Kolkata")).hour)
+    key = period(datetime.now(timezone(timedelta(hours=5, minutes=30))).hour)
     data = validated(key)
     target = root / "README.md"
     if target.read_bytes() != data:

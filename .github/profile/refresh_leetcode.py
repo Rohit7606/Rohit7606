@@ -1,6 +1,7 @@
 """Refresh the LeetCode snapshot and regenerate all period variants together."""
 import json
 import re
+import subprocess
 import time
 
 from clock import root, templates, sha256, validated
@@ -39,7 +40,7 @@ def apply_snapshot(current):
     for key in periods:
         validated(key)
         path = templates / f"{key}.txt"
-        approved = path.read_bytes()
+        approved = path.read_bytes().replace(b"\r\n", b"\n")
         block, assets = render_period(key, current, badge)
         updated, count = picture.subn(lambda _: block, approved)
         if count != 1 or set(asset_reference.findall(block)) != {name.encode() for name in assets}:
@@ -67,9 +68,9 @@ def refresh():
         try:
             current = snapshot(settings["account"])
             break
-        except (OSError, ValueError, KeyError, TypeError, AttributeError):
+        except (OSError, ValueError, KeyError, TypeError, AttributeError, subprocess.TimeoutExpired) as error:
             if attempt == 2:
-                print("::warning::LeetCode refresh failed. Retaining the last verified spectrum.")
+                print(f"::warning::LeetCode refresh failed ({type(error).__name__}). Retaining the last verified spectrum.")
                 return
             time.sleep(2 ** attempt)
 

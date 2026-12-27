@@ -4,7 +4,7 @@ import base64
 import hashlib
 import json
 import re
-import urllib.request
+import subprocess
 from datetime import datetime, timezone
 from html import escape
 
@@ -31,11 +31,21 @@ def validate(s, user):
 
 def fetch(user):
     body = json.dumps({"query": QUERY, "variables": {"name": user}}).encode()
-    req = urllib.request.Request(URL, body, {"Content-Type": "application/json"})
-    with urllib.request.urlopen(req, timeout=18) as res:
-        if res.url != URL:
-            raise ValueError("Unexpected endpoint")
-        return json.load(res)
+    command = (
+        "$ErrorActionPreference = 'Stop'; "
+        "$body = [Console]::In.ReadToEnd(); "
+        f"Invoke-RestMethod -Method Post -MaximumRedirection 0 -TimeoutSec 18 -Uri {URL} "
+        "-ContentType application/json -Body $body | ConvertTo-Json -Depth 12 -Compress"
+    )
+    result = subprocess.run(
+        ["pwsh", "-NoProfile", "-NonInteractive", "-Command", command],
+        input=body,
+        capture_output=True,
+        timeout=25,
+    )
+    if result.returncode:
+        raise OSError("LeetCode HTTP request failed")
+    return json.loads(result.stdout)
 
 
 def snapshot(user):
