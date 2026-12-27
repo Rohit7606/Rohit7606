@@ -1,0 +1,31 @@
+name: Chennai clock
+on:
+  schedule:
+    # 06:00, 11:00, 17:00 and 20:00 IST, with catch-up checks.
+    - cron: '30,37,50 0,5,11,14 * * *'
+    - cron: '7,23,43 * * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: profile-clock
+  cancel-in-progress: false
+jobs:
+  clock:
+    if: github.ref == 'refs/heads/main' && github.repository == 'Rohit7606/Rohit7606'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          ref: main
+      - name: Select the current Chennai period and validate its assets
+        run: python3 .github/profile/clock.py
+      - name: Publish on a period change
+        run: |
+          if git diff --quiet -- README.md; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- README.md
+          git commit -m 'chore: select the current Chennai profile'
+          git push origin HEAD:main
