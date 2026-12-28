@@ -1,5 +1,8 @@
 name: Chennai clock
 on:
+  push:
+    branches: [main]
+    paths: [.github/profile/resume-url.txt]
   workflow_dispatch:
 permissions:
   contents: write
