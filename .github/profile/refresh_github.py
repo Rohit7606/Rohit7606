@@ -1,4 +1,4 @@
-"""Refresh public activity and PRs together through the last completed UTC day."""
+"""Refresh public activity and PRs together through the current UTC day."""
 
 import json
 import re
@@ -28,7 +28,7 @@ BOUNDS = {
 
 def collect():
     api = Client(48)
-    end = datetime.now(timezone.utc).date() - timedelta(days=1)
+    end = datetime.now(timezone.utc).date()
     start = end - timedelta(days=364)
     history = calendar(api, ACCOUNT, start, end)
     daily = history["daily"]
