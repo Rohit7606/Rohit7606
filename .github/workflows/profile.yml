@@ -1,7 +1,5 @@
 name: Chennai profile
 on:
-  schedule:
-    - cron: '13 * * * *'
   workflow_dispatch:
 permissions:
   contents: write
@@ -18,12 +16,10 @@ jobs:
         with:
           ref: main
       - name: Refresh public GitHub activity
-        if: github.event_name == 'workflow_dispatch' || github.event.schedule == '13 * * * *'
         env:
           GH_TOKEN: ${{ github.token }}
         run: python .github/profile/refresh_github.py
       - name: Refresh LeetCode
-        if: github.event_name == 'workflow_dispatch' || github.event.schedule == '13 * * * *'
         run: python .github/profile/refresh_leetcode.py
       - name: Validate and select by current Chennai time
         run: python .github/profile/clock.py
