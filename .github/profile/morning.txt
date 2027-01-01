@@ -1,28 +1,28 @@
 <picture>
-  <source media="(max-width: 680px) and (prefers-reduced-motion: reduce) and (prefers-color-scheme: light)" srcset="assets/compact-light-still-d104f26a5d189759.svg">
-  <source media="(max-width: 680px) and (prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/compact-dark-still-bdc3aa1abe9e3261.svg">
-  <source media="(max-width: 680px) and (prefers-color-scheme: dark)" srcset="assets/compact-dark-e8a4e73cdf5bf9e9.svg">
-  <source media="(max-width: 680px) and (prefers-color-scheme: light)" srcset="assets/compact-light-4599fc77412dc87d.svg">
-  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: light)" srcset="assets/hero-light-still-7845f9bf8c3fd4f4.svg">
-  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/hero-dark-still-2add80c126d425f9.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark-d244e48a948a1465.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/hero-light-992351e048c26277.svg">
-  <img src="assets/hero-light-still-7845f9bf8c3fd4f4.svg" alt="ROHIT A · CHENNAI, IN · CSE ’28. Chennai workspace with a sleeping puppy, Android preview and GitHub display. 662 public contribution units from 2026-01-01 through 2026-12-31 UTC (365 days). Cumulative public units over the full year. Each column ends at the latest included day. Linear scale from zero to the annual total." width="100%">
+  <source media="(max-width: 680px) and (prefers-reduced-motion: reduce) and (prefers-color-scheme: light)" srcset="assets/compact-light-still-e4c69d8b500b5fdd.svg">
+  <source media="(max-width: 680px) and (prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/compact-dark-still-1ccb316ef7255040.svg">
+  <source media="(max-width: 680px) and (prefers-color-scheme: dark)" srcset="assets/compact-dark-dc2be7964d59c50d.svg">
+  <source media="(max-width: 680px) and (prefers-color-scheme: light)" srcset="assets/compact-light-d0ee324df5ff82ac.svg">
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: light)" srcset="assets/hero-light-still-b1668565bbcf8294.svg">
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/hero-dark-still-9379d57d44acda10.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark-ccba612cf968bd82.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/hero-light-3ff7bb8004944041.svg">
+  <img src="assets/hero-light-still-b1668565bbcf8294.svg" alt="ROHIT A · CHENNAI, IN · CSE ’28. Chennai workspace with a sleeping puppy, Android preview and GitHub display. 660 public contribution units from 2026-01-02 through 2027-01-01 UTC (365 days). Cumulative public units over the full year. Each column ends at the latest included day. Linear scale from zero to the annual total." width="100%">
 </picture>
 
 I’m a computer science student at Chennai Institute of Technology.\
 I build Android apps, full-stack products and tools for everyday problems.
 
 <picture>
-  <source media="(max-width: 720px) and (prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" srcset="assets/console-compact-dark-motion-8450d5a5aa941fd3.svg">
-  <source media="(max-width: 720px) and (prefers-color-scheme: dark)" srcset="assets/console-compact-dark-21e8c39eed9c3dfc.svg">
-  <source media="(max-width: 720px) and (prefers-color-scheme: light) and (prefers-reduced-motion: no-preference)" srcset="assets/console-compact-light-motion-3147e3477ebbb816.svg">
-  <source media="(max-width: 720px) and (prefers-color-scheme: light)" srcset="assets/console-compact-light-e1047b9ca223807a.svg">
-  <source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" srcset="assets/console-dark-motion-bc3426ae55766e7b.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/console-dark-6e86cf78c88db99e.svg">
-  <source media="(prefers-color-scheme: light) and (prefers-reduced-motion: no-preference)" srcset="assets/console-light-motion-31189b8133671cd2.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/console-light-6c8c55aaea8eb263.svg">
-  <img src="assets/console-light-6c8c55aaea8eb263.svg" alt="Engineering console. Public PRs authored from 2026-01-01 through 2026-12-31 UTC. 56 opened, 55 merged, 1 open, 0 closed without merge at cutoff. 10 repositories. Rohit7606/FrayFuse 11. Rohit7606/Scrolla 11. monish1929/MayDay (external) 11. Rohit7606/FitFuse 6. Rohit7606/Respira-AI 4. Rohit7606/SentinelZero 4. Rohit7606/SkillSphere 3. Rohit7606/Voltaic 3. Rohit7606/Waypoint 2. Rohit7606/scrolla-releases 1." width="100%">
+  <source media="(max-width: 720px) and (prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" srcset="assets/console-compact-dark-motion-50fa71dc6381794b.svg">
+  <source media="(max-width: 720px) and (prefers-color-scheme: dark)" srcset="assets/console-compact-dark-9cc076639003af4b.svg">
+  <source media="(max-width: 720px) and (prefers-color-scheme: light) and (prefers-reduced-motion: no-preference)" srcset="assets/console-compact-light-motion-656c65c2023a5fa7.svg">
+  <source media="(max-width: 720px) and (prefers-color-scheme: light)" srcset="assets/console-compact-light-ebe22fd1aa29c608.svg">
+  <source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" srcset="assets/console-dark-motion-cb23d258939a49a9.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/console-dark-6ede30b4b12c5c47.svg">
+  <source media="(prefers-color-scheme: light) and (prefers-reduced-motion: no-preference)" srcset="assets/console-light-motion-bf49fd696ada0165.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/console-light-adca5afaa86a12c7.svg">
+  <img src="assets/console-light-adca5afaa86a12c7.svg" alt="Engineering console. Public PRs authored from 2026-01-02 through 2027-01-01 UTC. 56 opened, 55 merged, 1 open, 0 closed without merge at cutoff. 10 repositories. Rohit7606/FrayFuse 11. Rohit7606/Scrolla 11. monish1929/MayDay (external) 11. Rohit7606/FitFuse 6. Rohit7606/Respira-AI 4. Rohit7606/SentinelZero 4. Rohit7606/SkillSphere 3. Rohit7606/Voltaic 3. Rohit7606/Waypoint 2. Rohit7606/scrolla-releases 1." width="100%">
 </picture>
 
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects-dark-b3b557bae8b32720.svg"><source media="(prefers-color-scheme: light)" srcset="assets/projects-light-737c8e133d298c5f.svg"><img src="assets/projects-light-737c8e133d298c5f.svg" width="244" alt="Selected projects"></picture></h2>
