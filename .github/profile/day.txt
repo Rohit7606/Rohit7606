@@ -58,15 +58,15 @@ I build Android apps, full-stack products and tools for everyday problems.
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/solving-dark-6fcacc1d9083fb31.svg"><source media="(prefers-color-scheme: light)" srcset="assets/solving-light-c371c5e2254b58e9.svg"><img src="assets/solving-light-c371c5e2254b58e9.svg" width="244" alt="Problem solving"></picture></h2>
 
 <picture>
-  <source media="(max-width: 700px) and (prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" srcset="assets/spectrum-compact-dark-75ed44f012070d0a.svg">
-  <source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="assets/spectrum-compact-dark-still-4d8f29729c51d018.svg">
-  <source media="(max-width: 700px) and (prefers-color-scheme: light) and (prefers-reduced-motion: no-preference)" srcset="assets/spectrum-compact-light-341d0d9c2f4c92e2.svg">
-  <source media="(max-width: 700px) and (prefers-color-scheme: light)" srcset="assets/spectrum-compact-light-still-0daa2e27b25ae910.svg">
-  <source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" srcset="assets/spectrum-dark-bae6228d49506803.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/spectrum-dark-still-0048cf96de83c989.svg">
-  <source media="(prefers-color-scheme: light) and (prefers-reduced-motion: no-preference)" srcset="assets/spectrum-light-75fcf12cff0432ea.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/spectrum-light-still-97348a6b23c91a07.svg">
-  <img width="100%" src="assets/spectrum-light-still-97348a6b23c91a07.svg" alt="Snapshot 2026-12-31T13:16:25Z: 789 solved, 397 Easy, 355 Medium, 37 Hard. Knight badge">
+  <source media="(max-width: 700px) and (prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" srcset="assets/spectrum-compact-dark-7534b4b7f6ef546d.svg">
+  <source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="assets/spectrum-compact-dark-still-bad4383c128e9164.svg">
+  <source media="(max-width: 700px) and (prefers-color-scheme: light) and (prefers-reduced-motion: no-preference)" srcset="assets/spectrum-compact-light-c6b44036499104ad.svg">
+  <source media="(max-width: 700px) and (prefers-color-scheme: light)" srcset="assets/spectrum-compact-light-still-d2476bcb3705f2f3.svg">
+  <source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" srcset="assets/spectrum-dark-ec75a3d6a5b10f9d.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/spectrum-dark-still-a9852c563963f397.svg">
+  <source media="(prefers-color-scheme: light) and (prefers-reduced-motion: no-preference)" srcset="assets/spectrum-light-ec0736b3881b71aa.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/spectrum-light-still-7c3b0fdfb3ccb6cf.svg">
+  <img width="100%" src="assets/spectrum-light-still-7c3b0fdfb3ccb6cf.svg" alt="Snapshot 2027-01-01T14:16:28Z: 790 solved, 398 Easy, 355 Medium, 37 Hard. Knight badge">
 </picture>
 
 ---
